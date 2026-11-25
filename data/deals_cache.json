@@ -1,23 +1,17 @@
 {
-  "ozb_983149": {
-    "seen_at": "2026-11-14T16:23:35.241912+00:00",
-    "title": "Bose Ultra Open Earbuds (Black) $249 (RRP $449.95) Delivered @ Amazon AU",
-    "source": "ozbargain",
-    "status": "rejected",
-    "sale_price": 249.0
-  },
-  "ozb_983792": {
-    "seen_at": "2026-11-17T18:57:45.357988+00:00",
-    "title": "Apple AirPods Pro 3 $289 Delivered / C&C / In-Store @ BIG W",
-    "source": "ozbargain",
-    "status": "rejected",
-    "sale_price": 289.0
-  },
   "ozb_984585": {
     "seen_at": "2026-11-21T02:57:15.687795+00:00",
     "title": "Apple Airpods Pro3 $276.99 + Delivery ($0 Uber One) via Officeworks @ Uber Eats (First Officeworks Order)",
     "source": "ozbargain",
     "status": "rejected",
     "sale_price": 276.99
+  },
+  "ozb_985534": {
+    "seen_at": "2026-11-25T19:46:41.895454+00:00",
+    "title": "Ryobi 18V ONE+ 3-Piece Garden Care Kit $399 Delivered / C&C / in-Store @ Bunnings",
+    "source": "ozbargain",
+    "status": "alerted",
+    "sale_price": 399.0,
+    "alerted": true
   }
 }
