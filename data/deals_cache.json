@@ -13,5 +13,12 @@
     "status": "alerted",
     "sale_price": 399.0,
     "alerted": true
+  },
+  "ozb_986164": {
+    "seen_at": "2026-11-27T19:21:25.875222+00:00",
+    "title": "Apple AirPods Pro 3 $279.99 Delivered @ Amazon AU",
+    "source": "ozbargain",
+    "status": "rejected",
+    "sale_price": 279.99
   }
 }
