@@ -1,11 +1,4 @@
 {
-  "ozb_984585": {
-    "seen_at": "2026-11-21T02:57:15.687795+00:00",
-    "title": "Apple Airpods Pro3 $276.99 + Delivery ($0 Uber One) via Officeworks @ Uber Eats (First Officeworks Order)",
-    "source": "ozbargain",
-    "status": "rejected",
-    "sale_price": 276.99
-  },
   "ozb_985534": {
     "seen_at": "2026-11-25T19:46:41.895454+00:00",
     "title": "Ryobi 18V ONE+ 3-Piece Garden Care Kit $399 Delivered / C&C / in-Store @ Bunnings",
@@ -20,5 +13,13 @@
     "source": "ozbargain",
     "status": "rejected",
     "sale_price": 279.99
+  },
+  "ozb_986368": {
+    "seen_at": "2026-11-29T02:45:53.969576+00:00",
+    "title": "RYOBI 36V HP Brushless 46cm Lawn Mower & 600CFM Jet Blower 6Ah Kit for $599 and receive $100 gift card via redemption @ Bunnings",
+    "source": "ozbargain",
+    "status": "alerted",
+    "sale_price": 599.0,
+    "alerted": true
   }
 }
