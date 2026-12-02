@@ -21,5 +21,12 @@
     "status": "alerted",
     "sale_price": 599.0,
     "alerted": true
+  },
+  "ozb_986970": {
+    "seen_at": "2026-12-02T07:34:35.903143+00:00",
+    "title": "50% off RRP on Selected Bose Products @ MYER",
+    "source": "ozbargain",
+    "status": "rejected",
+    "sale_price": 224.98
   }
 }
