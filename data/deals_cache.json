@@ -28,5 +28,13 @@
     "source": "ozbargain",
     "status": "rejected",
     "sale_price": 224.98
+  },
+  "ozb_987020": {
+    "seen_at": "2026-12-02T17:12:19.891312+00:00",
+    "title": "Bose Ultra Open Earbuds 1st Gen (Black, Gold or White) $179.98 Delivered, SoundLink Micro Speaker 2nd Gen $71.98 @ Myer",
+    "source": "ozbargain",
+    "status": "alerted",
+    "sale_price": 179.98,
+    "alerted": true
   }
 }
