@@ -6,5 +6,12 @@
     "status": "alerted",
     "sale_price": 279.0,
     "alerted": true
+  },
+  "ozb_989179": {
+    "seen_at": "2026-12-16T09:41:00.450470+00:00",
+    "title": "Stanley FatMax V20 Hedge Trimmer 4.0Ah Kit $80.50 Delivered @ Amazon AU",
+    "source": "ozbargain",
+    "status": "rejected",
+    "sale_price": 80.5
   }
 }
