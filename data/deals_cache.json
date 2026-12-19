@@ -13,5 +13,13 @@
     "source": "ozbargain",
     "status": "rejected",
     "sale_price": 80.5
+  },
+  "ozb_989559": {
+    "seen_at": "2026-12-19T00:59:17.234136+00:00",
+    "title": "DeWALT 18V XR Brushless Split-Shaft Line Trimmer 5.0Ah Kit (DCMST561P1-XE) $249 (Was $299) Delivered / C&C / in-Store @ Bunnings",
+    "source": "ozbargain",
+    "status": "alerted",
+    "sale_price": 249.0,
+    "alerted": true
   }
 }
