@@ -1,12 +1,4 @@
 {
-  "ozb_988609": {
-    "seen_at": "2026-12-12T11:40:30.725944+00:00",
-    "title": "Ryobi 18V ONE+ Brushless 33cm Lawn Mower 4Ah Kit (R18XLMW74) – $279 in-Store Only @ Bunnings",
-    "source": "ozbargain",
-    "status": "alerted",
-    "sale_price": 279.0,
-    "alerted": true
-  },
   "ozb_989179": {
     "seen_at": "2026-12-16T09:41:00.450470+00:00",
     "title": "Stanley FatMax V20 Hedge Trimmer 4.0Ah Kit $80.50 Delivered @ Amazon AU",
@@ -20,6 +12,14 @@
     "source": "ozbargain",
     "status": "alerted",
     "sale_price": 249.0,
+    "alerted": true
+  },
+  "ozb_989994": {
+    "seen_at": "2026-12-22T02:58:46.476981+00:00",
+    "title": "Ozito PXC 36V (2x18V) 420mm Brushless Steel Deck Lawn Mower Kit (2x 4.0Ah Batteries) $349 C&C/In-Store @ Bunnings",
+    "source": "ozbargain",
+    "status": "alerted",
+    "sale_price": 349.0,
     "alerted": true
   }
 }
